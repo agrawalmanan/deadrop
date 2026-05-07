@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "716462789991",
+    "firebase_url": "https://deadrop-49e54-default-rtdb.firebaseio.com",
+    "project_id": "deadrop-49e54",
+    "storage_bucket": "deadrop-49e54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:716462789991:android:0ea1be8437bbcb83634bc2",
+        "android_client_info": {
+          "package_name": "com.example.deadrop_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsX79a7wVkEZX6lqqtX-qbsWacGNYUY5s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
