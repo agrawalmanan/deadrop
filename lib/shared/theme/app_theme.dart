@@ -18,7 +18,6 @@ class AppTheme {
         primary: primaryRed,
         secondary: Color(0xFFFF5252),
         surface: cardBg,
-        background: darkBg,
         error: dangerRed,
       ),
       appBarTheme: const AppBarTheme(
