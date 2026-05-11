@@ -15,6 +15,7 @@ import 'firebase_options.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'login_screen.dart';
 import 'contacts_screen.dart';
+import 'features/safe_route/safe_route_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -630,6 +631,20 @@ class _DeadropHomeState extends State<DeadropHome>
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
+
+                        ElevatedButton(
+                              onPressed: () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (_) => const SafeRouteScreen(),
+                                  ),
+                                );
+                              },
+                               child: const Text("Find Safe Route"),
+                        ),
+
+                        const SizedBox(height: 20),
                       AnimatedBuilder(
                         animation: _pulseController,
                         builder: (context, child) {
